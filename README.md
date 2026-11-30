@@ -11,7 +11,7 @@ Building end-to-end mastery in machine learning, deep learning, and production A
 [![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine_Learning-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557c?style=for-the-badge)](https://matplotlib.org/)
-[![Learning](https://img.shields.io/badge/Status-Day_38_Completed-2ea44f?style=for-the-badge)](https://github.com/asadsajjadcodes-maker/ml-local-ai-automation-lab)
+[![Learning](https://img.shields.io/badge/Status-Day_39_Completed-2ea44f?style=for-the-badge)](https://github.com/asadsajjadcodes-maker/ml-local-ai-automation-lab)
 
 [Repository](https://github.com/asadsajjadcodes-maker/ml-local-ai-automation-lab) · [My GitHub Profile](https://github.com/asadsajjadcodes-maker)
 
@@ -30,7 +30,7 @@ This repository documents my step-by-step engineering progression from foundatio
 
 ## 📈 Progress at a Glance
 
-**Completed: 38 Learning Days (Up to Day 38)** · **Current Stage: Supervised Classification**
+**Completed: 39 Learning Days (Up to Day 39)** · **Current Stage: Supervised Classification**
 
 | Day | Topic | Core Implementation & Concepts Practised | Implementation | Status |
 |---:|---|---|:---:|:---:|
@@ -72,6 +72,7 @@ This repository documents my step-by-step engineering progression from foundatio
 | **36** | Zero-Safe Classification Metrics | Evaluate NumPy-based binary predictions using Confusion Matrix, Accuracy, Precision, Recall, and F1 Score with `zero_division=0` safety handling | [`classification_metrics.py`](src/ml_core/classification/day_36/classification_metrics.py) | ✅ |
 | **37** | Confusion Matrix Decomposition & Manual Metrics | Extract confusion matrix quadrants (TN, FP, FN, TP) and manually derive Accuracy, Precision, Recall, and F1 Score from matrix elements | [`confusion_matrix.py`](src/ml_core/classification/day_37/confusion_matrix.py) | ✅ |
 | **38** | ROC Curve & AUC Score | Compute classification thresholds, False Positive Rate (FPR), True Positive Rate (TPR), and Area Under the ROC Curve (AUC) with Scikit-Learn, and visualize trade-offs via Matplotlib | [`roc_auc.py`](src/ml_core/classification/day_38/roc_auc.py) | ✅ |
+| **39** | Decision Tree Rules & Interpretability | Train a depth-constrained `DecisionTreeClassifier` (`max_depth=1`), extract human-readable decision threshold rules via `export_text`, and run inference on unseen data | [`decision_tree.py`](src/ml_core/classification/day_39/decision_tree.py) | ✅ |
 
 ---
 
@@ -120,7 +121,8 @@ ml-local-ai-automation-lab/
 │           ├── day_35/   # Binary classifier from scratch: Sigmoid, BCE loss, gradient descent & inference
 │           ├── day_36/   # Zero-safe classification metrics with NumPy arrays & zero_division=0 handling
 │           ├── day_37/   # Confusion matrix decomposition: TN, FP, FN, TP extraction & manual metrics derivation
-│           └── day_38/   # ROC curve, AUC score calculation & threshold trade-off visualization
+│           ├── day_38/   # ROC curve, AUC score calculation & threshold trade-off visualization
+│           └── day_39/   # Decision tree rules: max_depth=1 stump, export_text interpretability & inference
 ├── .gitattributes
 ├── .gitignore
 └── README.md
@@ -166,13 +168,14 @@ python src/ml_core/classification/day_35/binary_classifier_from_scratch.py
 python src/ml_core/classification/day_36/classification_metrics.py
 python src/ml_core/classification/day_37/confusion_matrix.py
 python src/ml_core/classification/day_38/roc_auc.py
+python src/ml_core/classification/day_39/decision_tree.py
 ```
 
 ---
 
 <div align="center">
 
-**Progress: 38 Learning Days Completed**  
+**Progress: 39 Learning Days Completed**  
 *Learn the concept. Implement it. Test it. Understand why it works.*
 
 </div>
