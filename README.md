@@ -11,7 +11,7 @@ Building end-to-end mastery in machine learning, deep learning, and production A
 [![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine_Learning-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557c?style=for-the-badge)](https://matplotlib.org/)
-[![Learning](https://img.shields.io/badge/Status-Day_43_Completed-2ea44f?style=for-the-badge)](https://github.com/asadsajjadcodes-maker/ml-local-ai-automation-lab)
+[![Learning](https://img.shields.io/badge/Status-Day_44_Completed-2ea44f?style=for-the-badge)](https://github.com/asadsajjadcodes-maker/ml-local-ai-automation-lab)
 
 [Repository](https://github.com/asadsajjadcodes-maker/ml-local-ai-automation-lab) · [My GitHub Profile](https://github.com/asadsajjadcodes-maker)
 
@@ -30,7 +30,7 @@ This repository documents my step-by-step engineering progression from foundatio
 
 ## 📈 Progress at a Glance
 
-**Completed: 43 Learning Days (Up to Day 43)** · **Current Stage: Supervised Classification**
+**Completed: 44 Learning Days (Up to Day 44)** · **Current Stage: Unsupervised Clustering**
 
 | Day | Topic | Core Implementation & Concepts Practised | Implementation | Status |
 |---:|---|---|:---:|:---:|
@@ -77,6 +77,7 @@ This repository documents my step-by-step engineering progression from foundatio
 | **41** | K-Nearest Neighbors (KNN) & Feature Scaling Pipeline | Build a leak-free `make_pipeline(StandardScaler(), KNeighborsClassifier(n_neighbors=3))` on stratified splits, evaluate test accuracy and confusion matrix, and classify unseen student data | [`knn_classifier.py`](src/ml_core/classification/day_41/knn_classifier.py) | ✅ |
 | **42** | Support Vector Machine (Linear SVM) | Train a linear-kernel Support Vector Classifier (`SVC(kernel="linear")`) on stratified splits, evaluate accuracy and confusion matrix on held-out test samples, and predict on unseen inputs | [`svm_classifier.py`](src/ml_core/classification/day_42/svm_classifier.py) | ✅ |
 | **43** | Gaussian Naive Bayes Classification | Train a `GaussianNB` probabilistic classifier on stratified splits, evaluate test accuracy and confusion matrix, and inspect posterior class probabilities (`predict_proba`) on unseen inputs | [`naive_bayes.py`](src/ml_core/classification/day_43/naive_bayes.py) | ✅ |
+| **44** | K-Means Customer Segmentation | Scale monthly spending and visit data, train a 3-cluster `KMeans` model, inspect cluster assignments and centroids, and visualize customer segments | [`kmeans.py`](src/ml_core/clustering/day_44/kmeans.py) | ✅ |
 
 ---
 
@@ -131,6 +132,8 @@ ml-local-ai-automation-lab/
 │           ├── day_41/   # K-Nearest Neighbors: StandardScaler pipeline, k=3 classification & inference
 │           ├── day_42/   # Support Vector Machine: linear-kernel SVC, evaluation & inference
 │           └── day_43/   # Gaussian Naive Bayes: GaussianNB classification, predict_proba & evaluation
+│       └── clustering/
+│           └── day_44/   # K-Means customer segmentation with scaled features, centroids & visualization
 ├── .gitattributes
 ├── .gitignore
 └── README.md
@@ -181,13 +184,14 @@ python src/ml_core/classification/day_40/random_forest.py
 python src/ml_core/classification/day_41/knn_classifier.py
 python src/ml_core/classification/day_42/svm_classifier.py
 python src/ml_core/classification/day_43/naive_bayes.py
+python src/ml_core/clustering/day_44/kmeans.py
 ```
 
 ---
 
 <div align="center">
 
-**Progress: 43 Learning Days Completed**  
+**Progress: 44 Learning Days Completed**
 *Learn the concept. Implement it. Test it. Understand why it works.*
 
 </div>
