@@ -122,21 +122,21 @@ ml-local-ai-automation-lab/
 │       │   ├── day_30/   # Hyperparameter tuning: GridSearchCV over Ridge & Lasso alpha values
 │       │   └── day_31/   # End-to-end House Price Project: preprocessing pipeline, GridSearchCV, baseline & inference
 │       ├── classification/
-│           ├── day_32/   # Binary classification with DecisionTreeClassifier
-│           ├── day_33/   # Logistic Regression: class probabilities (predict_proba) & binary classification
-│           ├── day_34/   # Classification metrics: Confusion Matrix, Accuracy, Precision, Recall, F1 & report
-│           ├── day_35/   # Binary classifier from scratch: Sigmoid, BCE loss, gradient descent & inference
-│           ├── day_36/   # Zero-safe classification metrics with NumPy arrays & zero_division=0 handling
-│           ├── day_37/   # Confusion matrix decomposition: TN, FP, FN, TP extraction & manual metrics derivation
-│           ├── day_38/   # ROC curve, AUC score calculation & threshold trade-off visualization
-│           ├── day_39/   # Decision tree rules: max_depth=1 stump, export_text interpretability & inference
-│           ├── day_40/   # Random Forest ensemble: stratified split, 100 trees, evaluation & inference
-│           ├── day_41/   # K-Nearest Neighbors: StandardScaler pipeline, k=3 classification & inference
-│           ├── day_42/   # Support Vector Machine: linear-kernel SVC, evaluation & inference
-│           └── day_43/   # Gaussian Naive Bayes: GaussianNB classification, predict_proba & evaluation
+│       │   ├── day_32/   # Binary classification with DecisionTreeClassifier
+│       │   ├── day_33/   # Logistic Regression: class probabilities (predict_proba) & binary classification
+│       │   ├── day_34/   # Classification metrics: Confusion Matrix, Accuracy, Precision, Recall, F1 & report
+│       │   ├── day_35/   # Binary classifier from scratch: Sigmoid, BCE loss, gradient descent & inference
+│       │   ├── day_36/   # Zero-safe classification metrics with NumPy arrays & zero_division=0 handling
+│       │   ├── day_37/   # Confusion matrix decomposition: TN, FP, FN, TP extraction & manual metrics derivation
+│       │   ├── day_38/   # ROC curve, AUC score calculation & threshold trade-off visualization
+│       │   ├── day_39/   # Decision tree rules: max_depth=1 stump, export_text interpretability & inference
+│       │   ├── day_40/   # Random Forest ensemble: stratified split, 100 trees, evaluation & inference
+│       │   ├── day_41/   # K-Nearest Neighbors: StandardScaler pipeline, k=3 classification & inference
+│       │   ├── day_42/   # Support Vector Machine: linear-kernel SVC, evaluation & inference
+│       │   └── day_43/   # Gaussian Naive Bayes: GaussianNB classification, predict_proba & evaluation
 │       ├── clustering/
-│           ├── day_44/   # K-Means customer segmentation with scaled features, centroids & visualization
-│           └── day_46/   # Hierarchical clustering with Ward linkage, dendrogram & customer visualization
+│       │   ├── day_44/   # K-Means customer segmentation with scaled features, centroids & visualization
+│       │   └── day_46/   # Hierarchical clustering with Ward linkage, dendrogram & customer visualization
 │       └── dimensionality_reduction/
 │           └── day_45/   # PCA: feature scaling, 2-component reduction & variance visualization
 ├── .gitattributes
