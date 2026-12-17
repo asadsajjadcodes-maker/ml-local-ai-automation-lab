@@ -59,10 +59,10 @@ The diagram below shows the decision loop we want to practice:
 
 ## 3. Run the code
 
-From the repository root:
+From this lesson folder:
 
 ```bash
-python src/ml_core/clustering/day_48/cluster_evaluation.py
+python cluster_evaluation.py
 ```
 
 It creates deterministic blob-shaped and moon-shaped datasets, scales their features, fits K-Means and DBSCAN, reports silhouette and coverage, and saves `cluster_evaluation.png` next to the script. Inspect the chart before deciding which result is better; there is no single winner across both shapes.
@@ -104,10 +104,10 @@ Choose one answer for each question. Answers are at the bottom; try first withou
 
 ## 5. Test it
 
-Run the checks from the repository root:
+Run the checks from this lesson folder:
 
 ```bash
-python -m unittest discover -s src/ml_core/clustering/day_48 -p "test_*.py" -v
+python -m unittest -v
 ```
 
 ## Boss battle

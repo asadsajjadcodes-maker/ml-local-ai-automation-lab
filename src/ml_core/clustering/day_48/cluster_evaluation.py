@@ -1,7 +1,7 @@
 """Compare cluster shapes and evaluate cluster assignments with silhouette score.
 
-Run from the repository root:
-    python src/ml_core/clustering/day_48/cluster_evaluation.py
+Run from this lesson folder:
+    python cluster_evaluation.py
 """
 
 from pathlib import Path
