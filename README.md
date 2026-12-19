@@ -11,7 +11,7 @@ Building end-to-end mastery in machine learning, deep learning, and production A
 [![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine_Learning-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557c?style=for-the-badge)](https://matplotlib.org/)
-[![Learning](https://img.shields.io/badge/Status-Day_48_Completed-2ea44f?style=for-the-badge)](https://github.com/asadsajjadcodes-maker/ml-local-ai-automation-lab)
+[![Learning](https://img.shields.io/badge/Status-Day_49_Completed-2ea44f?style=for-the-badge)](https://github.com/asadsajjadcodes-maker/ml-local-ai-automation-lab)
 
 [Repository](https://github.com/asadsajjadcodes-maker/ml-local-ai-automation-lab) · [My GitHub Profile](https://github.com/asadsajjadcodes-maker)
 
@@ -30,7 +30,7 @@ This repository documents my step-by-step engineering progression from foundatio
 
 ## 📈 Progress at a Glance
 
-**Completed: 48 Learning Days (Up to Day 48)** · **Current Stage: Clustering Evaluation**
+**Completed: 49 Learning Days (Up to Day 49)** · **Current Stage: Gaussian Mixture Models**
 
 | Day | Topic | Core Implementation & Concepts Practised | Implementation | Status |
 |---:|---|---|:---:|:---:|
@@ -82,6 +82,7 @@ This repository documents my step-by-step engineering progression from foundatio
 | **46** | Hierarchical Customer Clustering | Standardize spending and visit features, build a Ward-linkage hierarchy, visualize the dendrogram, and assign customers to three clusters | [`hierarchical_clustering.py`](src/ml_core/clustering/day_46/hierarchical_clustering.py) | ✅ |
 | **47** | DBSCAN Density-Based Clustering | Generate non-linear `make_moons` data, standardize features, train a `DBSCAN` model (`eps`, `min_samples`), count clusters and noise points (label `-1`), and visualize the discovered clusters | [`dbscan.py`](src/ml_core/clustering/day_47/dbscan.py) | ✅ |
 | **48** | Evaluating Clustering | Generate 4 blobs with `make_blobs`, cluster them with `KMeans`, measure quality with the silhouette score, and visualize the groups | [`cluster_evaluation.py`](src/ml_core/clustering/day_48/cluster_evaluation.py) | ✅ |
+| **49** | Gaussian Mixture Models (GMM) | Generate 3 overlapping blobs with `make_blobs`, group them with `GaussianMixture`, inspect each point's group probabilities (`predict_proba`), find the least certain point, and visualize the groups | [`gaussian_mixture.py`](src/ml_core/clustering/day_49/gaussian_mixture.py) | ✅ |
 
 ---
 
@@ -140,7 +141,8 @@ ml-local-ai-automation-lab/
 │       │   ├── day_44/   # K-Means customer segmentation with scaled features, centroids & visualization
 │       │   ├── day_46/   # Hierarchical clustering with Ward linkage, dendrogram & customer visualization
 │       │   ├── day_47/   # DBSCAN: density-based clustering on moon-shaped data, noise detection & visualization
-│       │   └── day_48/   # Clustering evaluation: K-Means on blobs with silhouette score & visualization
+│       │   ├── day_48/   # Clustering evaluation: K-Means on blobs with silhouette score & visualization
+│       │   └── day_49/   # Gaussian Mixture Model: overlapping blobs, group probabilities & visualization
 │       └── dimensionality_reduction/
 │           └── day_45/   # PCA: feature scaling, 2-component reduction & variance visualization
 ├── .gitattributes
@@ -198,13 +200,14 @@ python src/ml_core/dimensionality_reduction/day_45/pca.py
 python src/ml_core/clustering/day_46/hierarchical_clustering.py
 python src/ml_core/clustering/day_47/dbscan.py
 python src/ml_core/clustering/day_48/cluster_evaluation.py
+python src/ml_core/clustering/day_49/gaussian_mixture.py
 ```
 
 ---
 
 <div align="center">
 
-**Progress: 48 Learning Days Completed**
+**Progress: 49 Learning Days Completed**
 *Learn the concept. Implement it. Test it. Understand why it works.*
 
 </div>
